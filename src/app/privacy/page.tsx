@@ -9,5 +9,5 @@ export const metadata = pageMetadata({
 });
 
 export default async function Page() {
-  return <LegalPage eyebrow="Legal" document={await loadLegalDocument("privacy")} />;
+  return <LegalPage eyebrow="Legal" numbered document={await loadLegalDocument("privacy")} />;
 }
