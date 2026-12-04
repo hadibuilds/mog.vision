@@ -73,7 +73,7 @@ We may update these terms or the app. When we update the terms, we change the ef
 
 ## Governing law
 
-These terms are governed by the laws of the State of Washington, United States, without regard to conflict-of-law rules, subject to any consumer rights you have that cannot be waived.
+These terms are governed by the laws of the State of {{STATE}}, United States, without regard to conflict-of-law rules, subject to any consumer rights you have that cannot be waived.
 
 ## Contact
 
